@@ -1,0 +1,49 @@
+.contact {
+  border-bottom: none;
+}
+
+.contact-inner {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-inner .eyebrow {
+  display: inline-block;
+}
+
+.contact-title {
+  margin-top: 18px;
+  font-size: clamp(32px, 5vw, 48px);
+  color: var(--text-primary);
+}
+
+.contact-text {
+  margin: 22px auto 0;
+  max-width: 480px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.contact-actions {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.contact-location {
+  margin-top: 32px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+
+@media (max-width: 560px) {
+  .contact-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
